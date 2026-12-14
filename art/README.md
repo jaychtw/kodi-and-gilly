@@ -1,5 +1,7 @@
 # Kodi & Gilly artwork
 
+[Editable 3D character models and Blender renders](3d-models/)
+
 | Artwork | Original illustration | Pixar-inspired 3D |
 | --- | --- | --- |
 | Kodi & Gilly in the wicker basket | [Original concept](concept/kodi-and-gilly-original.png) | [3D concept scene](style-explorations/pixar-inspired-3d/kodi-and-gilly-basket-scene.png) |
